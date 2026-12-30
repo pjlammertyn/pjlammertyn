@@ -13,3 +13,4 @@ Browse all public repositories on [GitHub](https://github.com/pjlammertyn?tab=re
 | [tier2-support](https://github.com/pjlammertyn/tier2-support) | Security-focused, self-hosted remote helpdesk console, mTLS control hub, and WebRTC relay for TailRemote, hardened for multi-VLAN enterprise networks. |
 | [tier-drop](https://github.com/pjlammertyn/tier-drop) | Ephemeral, end-to-end encrypted transfer channel for privileged administrative workflows across Tier 0, Tier 1, and Tier 2. |
 | [buddha-cms](https://github.com/pjlammertyn/buddha-cms) | Security-opinionated, Git-backed, schema-driven Jamstack CMS and incremental static site generator. |
+| [db-vitals](https://github.com/pjlammertyn/db-vitals) | Agentless, security-first, read-only database performance monitor and diagnostic console for SQL Server and PostgreSQL with real-time bottleneck triage, active session profiling, blocking analysis, and historical incident playback. |
